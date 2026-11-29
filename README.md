@@ -2,6 +2,13 @@
 
 Real phone numbers for AI agents: SMS, iMessage, WhatsApp, AI voice calls, and inbound events.
 
+## What your agent can do
+
+- **AI voice calls:** place a call from your Dial number, check its status, and read the transcript (`place_call`, `get_call`, `list_calls`, `stop_call`).
+- **Messages:** send and read SMS, iMessage, and WhatsApp messages (`send_message`, `list_messages`, `list_contacts`, `lookup_number`).
+- **Inbound events:** wait for incoming messages and completed calls (`wait_for_event`), and set who can call your number with inbound-call policies (`list_policies`, `create_policy`, `update_policy`).
+- **Numbers:** see your account and numbers, or request a new number (`get_account_status`, `list_numbers`, `purchase_number`).
+
 This package connects Hermes to Dial's hosted MCP server at `https://getdial.ai/mcp` (Streamable HTTP, OAuth 2.1). Available actions depend on the live tool catalog and your Dial account. It does not add features that Dial's MCP does not already expose. OAuth permission is not approval to contact someone or spend money.
 
 ## Connect
